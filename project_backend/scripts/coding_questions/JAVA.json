@@ -1,0 +1,1052 @@
+[
+  {
+    "title": "Count Vowels in a String",
+    "language": "JAVA",
+    "difficulty": "EASY",
+    "description": "Given a string, count the number of vowels (a, e, i, o, u) present in it. Treat uppercase and lowercase vowels as the same.",
+    "starter_code": "public class Solution {\n\n    public static int solve(String s) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 5,
+    "test_cases": [
+      {
+        "input": "Hello",
+        "expected_output": "2",
+        "is_hidden": false
+      },
+      {
+        "input": "Java",
+        "expected_output": "2",
+        "is_hidden": false
+      },
+      {
+        "input": "Interview",
+        "expected_output": "4",
+        "is_hidden": false
+      },
+      {
+        "input": "",
+        "expected_output": "0",
+        "is_hidden": true
+      },
+      {
+        "input": "rhythm",
+        "expected_output": "0",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Find the Second Largest Element",
+    "language": "JAVA",
+    "difficulty": "EASY",
+    "description": "Given an integer array with at least two distinct elements, return the second largest distinct element.",
+    "starter_code": "public class Solution {\n\n    public static int solve(int[] nums) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 5,
+    "test_cases": [
+      {
+        "input": "[3,1,4,2]",
+        "expected_output": "3",
+        "is_hidden": false
+      },
+      {
+        "input": "[10,20,30,40]",
+        "expected_output": "30",
+        "is_hidden": false
+      },
+      {
+        "input": "[9,5]",
+        "expected_output": "5",
+        "is_hidden": false
+      },
+      {
+        "input": "[7,7,5,3]",
+        "expected_output": "5",
+        "is_hidden": true
+      },
+      {
+        "input": "[-5,-2,-8,-1]",
+        "expected_output": "-2",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Check Anagram",
+    "language": "JAVA",
+    "difficulty": "EASY",
+    "description": "Given two strings, determine whether they are anagrams of each other. Ignore letter case.",
+    "starter_code": "public class Solution {\n\n    public static boolean solve(String s1, String s2) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 5,
+    "test_cases": [
+      {
+        "input": "\"listen\", \"silent\"",
+        "expected_output": "true",
+        "is_hidden": false
+      },
+      {
+        "input": "\"Triangle\", \"Integral\"",
+        "expected_output": "true",
+        "is_hidden": false
+      },
+      {
+        "input": "\"apple\", \"papel\"",
+        "expected_output": "true",
+        "is_hidden": false
+      },
+      {
+        "input": "\"rat\", \"car\"",
+        "expected_output": "false",
+        "is_hidden": true
+      },
+      {
+        "input": "\"\", \"\"",
+        "expected_output": "true",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Even Numbers",
+    "language": "JAVA",
+    "difficulty": "EASY",
+    "description": "Given an integer array, return the number of even elements present in the array.",
+    "starter_code": "public class Solution {\n\n    public static int solve(int[] nums) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 5,
+    "test_cases": [
+      {
+        "input": "[1,2,3,4,5]",
+        "expected_output": "2",
+        "is_hidden": false
+      },
+      {
+        "input": "[2,4,6]",
+        "expected_output": "3",
+        "is_hidden": false
+      },
+      {
+        "input": "[1,3,5]",
+        "expected_output": "0",
+        "is_hidden": false
+      },
+      {
+        "input": "[]",
+        "expected_output": "0",
+        "is_hidden": true
+      },
+      {
+        "input": "[-2,-3,-4,-5]",
+        "expected_output": "2",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "First Non-Repeating Character",
+    "language": "JAVA",
+    "difficulty": "EASY",
+    "description": "Given a string, return the first non-repeating character. If every character repeats, return '#'.",
+    "starter_code": "public class Solution {\n\n    public static char solve(String s) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 5,
+    "test_cases": [
+      {
+        "input": "leetcode",
+        "expected_output": "l",
+        "is_hidden": false
+      },
+      {
+        "input": "aabbc",
+        "expected_output": "c",
+        "is_hidden": false
+      },
+      {
+        "input": "swiss",
+        "expected_output": "w",
+        "is_hidden": false
+      },
+      {
+        "input": "aabbcc",
+        "expected_output": "#",
+        "is_hidden": true
+      },
+      {
+        "input": "",
+        "expected_output": "#",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Remove Duplicate Characters",
+    "language": "JAVA",
+    "difficulty": "EASY",
+    "description": "Given a string, remove duplicate characters while preserving the order of their first appearance.",
+    "starter_code": "public class Solution {\n\n    public static String solve(String s) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 5,
+    "test_cases": [
+      {
+        "input": "banana",
+        "expected_output": "ban",
+        "is_hidden": false
+      },
+      {
+        "input": "programming",
+        "expected_output": "progamin",
+        "is_hidden": false
+      },
+      {
+        "input": "abcabc",
+        "expected_output": "abc",
+        "is_hidden": false
+      },
+      {
+        "input": "",
+        "expected_output": "",
+        "is_hidden": true
+      },
+      {
+        "input": "aaaa",
+        "expected_output": "a",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Rotate Array Left by One",
+    "language": "JAVA",
+    "difficulty": "EASY",
+    "description": "Given an integer array, rotate it to the left by one position and return the resulting array.",
+    "starter_code": "public class Solution {\n\n    public static int[] solve(int[] nums) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 5,
+    "test_cases": [
+      {
+        "input": "[1,2,3,4]",
+        "expected_output": "[2,3,4,1]",
+        "is_hidden": false
+      },
+      {
+        "input": "[5,6]",
+        "expected_output": "[6,5]",
+        "is_hidden": false
+      },
+      {
+        "input": "[9,8,7]",
+        "expected_output": "[8,7,9]",
+        "is_hidden": false
+      },
+      {
+        "input": "[10]",
+        "expected_output": "[10]",
+        "is_hidden": true
+      },
+      {
+        "input": "[]",
+        "expected_output": "[]",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sum of Digits",
+    "language": "JAVA",
+    "difficulty": "EASY",
+    "description": "Given a non-negative integer, return the sum of its digits.",
+    "starter_code": "public class Solution {\n\n    public static int solve(int n) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 5,
+    "test_cases": [
+      {
+        "input": "1234",
+        "expected_output": "10",
+        "is_hidden": false
+      },
+      {
+        "input": "500",
+        "expected_output": "5",
+        "is_hidden": false
+      },
+      {
+        "input": "9",
+        "expected_output": "9",
+        "is_hidden": false
+      },
+      {
+        "input": "0",
+        "expected_output": "0",
+        "is_hidden": true
+      },
+      {
+        "input": "99999",
+        "expected_output": "45",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Check if Array is Sorted",
+    "language": "JAVA",
+    "difficulty": "EASY",
+    "description": "Given an integer array, return true if it is sorted in non-decreasing order. Otherwise, return false.",
+    "starter_code": "public class Solution {\n\n    public static boolean solve(int[] nums) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 5,
+    "test_cases": [
+      {
+        "input": "[1,2,3,4]",
+        "expected_output": "true",
+        "is_hidden": false
+      },
+      {
+        "input": "[1,1,2,2]",
+        "expected_output": "true",
+        "is_hidden": false
+      },
+      {
+        "input": "[4,3,2]",
+        "expected_output": "false",
+        "is_hidden": false
+      },
+      {
+        "input": "[5]",
+        "expected_output": "true",
+        "is_hidden": true
+      },
+      {
+        "input": "[]",
+        "expected_output": "true",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Word Count",
+    "language": "JAVA",
+    "difficulty": "EASY",
+    "description": "Given a sentence containing words separated by one or more spaces, return the total number of words.",
+    "starter_code": "public class Solution {\n\n    public static int solve(String sentence) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 5,
+    "test_cases": [
+      {
+        "input": "Java is fun",
+        "expected_output": "3",
+        "is_hidden": false
+      },
+      {
+        "input": "Hello",
+        "expected_output": "1",
+        "is_hidden": false
+      },
+      {
+        "input": "OpenAI creates AI",
+        "expected_output": "3",
+        "is_hidden": false
+      },
+      {
+        "input": "   multiple   spaces   here   ",
+        "expected_output": "3",
+        "is_hidden": true
+      },
+      {
+        "input": "",
+        "expected_output": "0",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Two Sum Indices",
+    "language": "JAVA",
+    "difficulty": "MEDIUM",
+    "description": "Given an integer array and a target value, return the indices of the two distinct elements whose sum equals the target. Return the indices in ascending order. It is guaranteed that exactly one valid answer exists.",
+    "starter_code": "public class Solution {\n\n    public static int[] solve(int[] nums, int target) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 10,
+    "test_cases": [
+      {
+        "input": "[2,7,11,15], 9",
+        "expected_output": "[0,1]",
+        "is_hidden": false
+      },
+      {
+        "input": "[3,2,4], 6",
+        "expected_output": "[1,2]",
+        "is_hidden": false
+      },
+      {
+        "input": "[3,3], 6",
+        "expected_output": "[0,1]",
+        "is_hidden": false
+      },
+      {
+        "input": "[-3,4,3,90], 0",
+        "expected_output": "[0,2]",
+        "is_hidden": true
+      },
+      {
+        "input": "[1000000,-1,1], 0",
+        "expected_output": "[1,2]",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Longest Consecutive Sequence",
+    "language": "JAVA",
+    "difficulty": "MEDIUM",
+    "description": "Given an unsorted integer array, return the length of the longest sequence of consecutive integers.",
+    "starter_code": "public class Solution {\n\n    public static int solve(int[] nums) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 10,
+    "test_cases": [
+      {
+        "input": "[100,4,200,1,3,2]",
+        "expected_output": "4",
+        "is_hidden": false
+      },
+      {
+        "input": "[0,3,7,2,5,8,4,6,0,1]",
+        "expected_output": "9",
+        "is_hidden": false
+      },
+      {
+        "input": "[9,1,5,2,6,3]",
+        "expected_output": "3",
+        "is_hidden": false
+      },
+      {
+        "input": "[]",
+        "expected_output": "0",
+        "is_hidden": true
+      },
+      {
+        "input": "[1]",
+        "expected_output": "1",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Group Words by Anagrams",
+    "language": "JAVA",
+    "difficulty": "MEDIUM",
+    "description": "Given an array of lowercase strings, group all anagrams together. Return the grouped lists in any order.",
+    "starter_code": "import java.util.*;\n\npublic class Solution {\n\n    public static List<List<String>> solve(String[] words) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 10,
+    "test_cases": [
+      {
+        "input": "[\"eat\",\"tea\",\"tan\",\"ate\",\"nat\",\"bat\"]",
+        "expected_output": "[[eat,tea,ate],[tan,nat],[bat]]",
+        "is_hidden": false
+      },
+      {
+        "input": "[\"abc\",\"bca\",\"cab\"]",
+        "expected_output": "[[abc,bca,cab]]",
+        "is_hidden": false
+      },
+      {
+        "input": "[\"a\",\"b\"]",
+        "expected_output": "[[a],[b]]",
+        "is_hidden": false
+      },
+      {
+        "input": "[]",
+        "expected_output": "[]",
+        "is_hidden": true
+      },
+      {
+        "input": "[\"\",\"\",\"\"]",
+        "expected_output": "[[, , ]]",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Product of Array Except Self",
+    "language": "JAVA",
+    "difficulty": "MEDIUM",
+    "description": "Given an integer array, return an array where each element is the product of all other elements except itself. Do not use division.",
+    "starter_code": "public class Solution {\n\n    public static int[] solve(int[] nums) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 10,
+    "test_cases": [
+      {
+        "input": "[1,2,3,4]",
+        "expected_output": "[24,12,8,6]",
+        "is_hidden": false
+      },
+      {
+        "input": "[-1,1,0,-3,3]",
+        "expected_output": "[0,0,9,0,0]",
+        "is_hidden": false
+      },
+      {
+        "input": "[2,3]",
+        "expected_output": "[3,2]",
+        "is_hidden": false
+      },
+      {
+        "input": "[5]",
+        "expected_output": "[1]",
+        "is_hidden": true
+      },
+      {
+        "input": "[0,0]",
+        "expected_output": "[0,0]",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Top K Frequent Elements",
+    "language": "JAVA",
+    "difficulty": "MEDIUM",
+    "description": "Given an integer array and an integer k, return the k most frequent elements in any order.",
+    "starter_code": "public class Solution {\n\n    public static int[] solve(int[] nums, int k) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 10,
+    "test_cases": [
+      {
+        "input": "[1,1,1,2,2,3], 2",
+        "expected_output": "[1,2]",
+        "is_hidden": false
+      },
+      {
+        "input": "[1], 1",
+        "expected_output": "[1]",
+        "is_hidden": false
+      },
+      {
+        "input": "[4,4,5,5,5,6], 1",
+        "expected_output": "[5]",
+        "is_hidden": false
+      },
+      {
+        "input": "[7,7,8,8,9], 2",
+        "expected_output": "[7,8]",
+        "is_hidden": true
+      },
+      {
+        "input": "[10,20,30], 3",
+        "expected_output": "[10,20,30]",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Longest Substring Without Repeating Characters",
+    "language": "JAVA",
+    "difficulty": "MEDIUM",
+    "description": "Given a string, return the length of the longest substring that contains no repeated characters.",
+    "starter_code": "public class Solution {\n\n    public static int solve(String s) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 10,
+    "test_cases": [
+      {
+        "input": "abcabcbb",
+        "expected_output": "3",
+        "is_hidden": false
+      },
+      {
+        "input": "bbbbb",
+        "expected_output": "1",
+        "is_hidden": false
+      },
+      {
+        "input": "pwwkew",
+        "expected_output": "3",
+        "is_hidden": false
+      },
+      {
+        "input": "",
+        "expected_output": "0",
+        "is_hidden": true
+      },
+      {
+        "input": "dvdf",
+        "expected_output": "3",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Merge Overlapping Intervals",
+    "language": "JAVA",
+    "difficulty": "MEDIUM",
+    "description": "Given an array of intervals where each interval is represented as [start, end], merge all overlapping intervals and return the merged result sorted by starting value.",
+    "starter_code": "public class Solution {\n\n    public static int[][] solve(int[][] intervals) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 10,
+    "test_cases": [
+      {
+        "input": "[[1,3],[2,6],[8,10],[15,18]]",
+        "expected_output": "[[1,6],[8,10],[15,18]]",
+        "is_hidden": false
+      },
+      {
+        "input": "[[1,4],[4,5]]",
+        "expected_output": "[[1,5]]",
+        "is_hidden": false
+      },
+      {
+        "input": "[[5,7],[1,2]]",
+        "expected_output": "[[1,2],[5,7]]",
+        "is_hidden": false
+      },
+      {
+        "input": "[[1,10],[2,3],[4,5]]",
+        "expected_output": "[[1,10]]",
+        "is_hidden": true
+      },
+      {
+        "input": "[]",
+        "expected_output": "[]",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Spiral Matrix Traversal",
+    "language": "JAVA",
+    "difficulty": "MEDIUM",
+    "description": "Given an m x n matrix, return all elements of the matrix in spiral order.",
+    "starter_code": "import java.util.*;\n\npublic class Solution {\n\n    public static List<Integer> solve(int[][] matrix) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 10,
+    "test_cases": [
+      {
+        "input": "[[1,2,3],[4,5,6],[7,8,9]]",
+        "expected_output": "[1,2,3,6,9,8,7,4,5]",
+        "is_hidden": false
+      },
+      {
+        "input": "[[1,2,3,4]]",
+        "expected_output": "[1,2,3,4]",
+        "is_hidden": false
+      },
+      {
+        "input": "[[1],[2],[3]]",
+        "expected_output": "[1,2,3]",
+        "is_hidden": false
+      },
+      {
+        "input": "[[1]]",
+        "expected_output": "[1]",
+        "is_hidden": true
+      },
+      {
+        "input": "[[1,2],[3,4],[5,6]]",
+        "expected_output": "[1,2,4,6,5,3]",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Validate Parentheses Expression",
+    "language": "JAVA",
+    "difficulty": "MEDIUM",
+    "description": "Given a string containing only the characters '(', ')', '{', '}', '[' and ']', determine whether the brackets are balanced and properly nested.",
+    "starter_code": "public class Solution {\n\n    public static boolean solve(String s) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 10,
+    "test_cases": [
+      {
+        "input": "()[]{}",
+        "expected_output": "true",
+        "is_hidden": false
+      },
+      {
+        "input": "([{}])",
+        "expected_output": "true",
+        "is_hidden": false
+      },
+      {
+        "input": "(]",
+        "expected_output": "false",
+        "is_hidden": false
+      },
+      {
+        "input": "",
+        "expected_output": "true",
+        "is_hidden": true
+      },
+      {
+        "input": "([)]",
+        "expected_output": "false",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Kth Smallest Element in a BST",
+    "language": "JAVA",
+    "difficulty": "MEDIUM",
+    "description": "Given the root of a Binary Search Tree and an integer k, return the kth smallest value present in the tree.",
+    "starter_code": "class TreeNode {\n    int val;\n    TreeNode left;\n    TreeNode right;\n    TreeNode(int val) {\n        this.val = val;\n    }\n}\n\npublic class Solution {\n\n    public static int solve(TreeNode root, int k) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 10,
+    "test_cases": [
+      {
+        "input": "BST:[3,1,4,null,2], k=1",
+        "expected_output": "1",
+        "is_hidden": false
+      },
+      {
+        "input": "BST:[5,3,6,2,4,null,null,1], k=3",
+        "expected_output": "3",
+        "is_hidden": false
+      },
+      {
+        "input": "BST:[2,1,3], k=2",
+        "expected_output": "2",
+        "is_hidden": false
+      },
+      {
+        "input": "BST:[1], k=1",
+        "expected_output": "1",
+        "is_hidden": true
+      },
+      {
+        "input": "BST:[4,2,6,1,3,5,7], k=7",
+        "expected_output": "7",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Median of Two Sorted Arrays",
+    "language": "JAVA",
+    "difficulty": "HARD",
+    "description": "Given two sorted integer arrays, return the median of the combined sorted array. Your solution should run in O(log(min(n, m))) time.",
+    "starter_code": "public class Solution {\n\n    public static double solve(int[] nums1, int[] nums2) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 15,
+    "test_cases": [
+      {
+        "input": "[1,3], [2]",
+        "expected_output": "2.0",
+        "is_hidden": false
+      },
+      {
+        "input": "[1,2], [3,4]",
+        "expected_output": "2.5",
+        "is_hidden": false
+      },
+      {
+        "input": "[0,0], [0,0]",
+        "expected_output": "0.0",
+        "is_hidden": false
+      },
+      {
+        "input": "[], [1]",
+        "expected_output": "1.0",
+        "is_hidden": true
+      },
+      {
+        "input": "[2], []",
+        "expected_output": "2.0",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Minimum Window Substring",
+    "language": "JAVA",
+    "difficulty": "HARD",
+    "description": "Given two strings s and t, return the smallest substring of s that contains every character from t (including duplicates). Return an empty string if no such substring exists.",
+    "starter_code": "public class Solution {\n\n    public static String solve(String s, String t) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 15,
+    "test_cases": [
+      {
+        "input": "\"ADOBECODEBANC\", \"ABC\"",
+        "expected_output": "BANC",
+        "is_hidden": false
+      },
+      {
+        "input": "\"a\", \"a\"",
+        "expected_output": "a",
+        "is_hidden": false
+      },
+      {
+        "input": "\"aa\", \"aa\"",
+        "expected_output": "aa",
+        "is_hidden": false
+      },
+      {
+        "input": "\"a\", \"aa\"",
+        "expected_output": "",
+        "is_hidden": true
+      },
+      {
+        "input": "\"ab\", \"b\"",
+        "expected_output": "b",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Largest Rectangle in Histogram",
+    "language": "JAVA",
+    "difficulty": "HARD",
+    "description": "Given an array representing the heights of histogram bars, return the area of the largest rectangle that can be formed.",
+    "starter_code": "public class Solution {\n\n    public static int solve(int[] heights) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 15,
+    "test_cases": [
+      {
+        "input": "[2,1,5,6,2,3]",
+        "expected_output": "10",
+        "is_hidden": false
+      },
+      {
+        "input": "[2,4]",
+        "expected_output": "4",
+        "is_hidden": false
+      },
+      {
+        "input": "[2,2,2]",
+        "expected_output": "6",
+        "is_hidden": false
+      },
+      {
+        "input": "[1]",
+        "expected_output": "1",
+        "is_hidden": true
+      },
+      {
+        "input": "[6,5,4,3,2,1]",
+        "expected_output": "12",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Word Ladder Length",
+    "language": "JAVA",
+    "difficulty": "HARD",
+    "description": "Given a begin word, an end word, and a dictionary of valid words, return the length of the shortest transformation sequence where only one character can be changed at a time and every intermediate word must exist in the dictionary.",
+    "starter_code": "import java.util.*;\n\npublic class Solution {\n\n    public static int solve(String beginWord, String endWord, List<String> wordList) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 15,
+    "test_cases": [
+      {
+        "input": "\"hit\", \"cog\", [\"hot\",\"dot\",\"dog\",\"lot\",\"log\",\"cog\"]",
+        "expected_output": "5",
+        "is_hidden": false
+      },
+      {
+        "input": "\"hit\", \"cog\", [\"hot\",\"dot\",\"dog\",\"lot\",\"log\"]",
+        "expected_output": "0",
+        "is_hidden": false
+      },
+      {
+        "input": "\"a\", \"c\", [\"a\",\"b\",\"c\"]",
+        "expected_output": "2",
+        "is_hidden": false
+      },
+      {
+        "input": "\"red\", \"tax\", [\"ted\",\"tex\",\"red\",\"tax\",\"tad\",\"den\",\"rex\",\"pee\"]",
+        "expected_output": "4",
+        "is_hidden": true
+      },
+      {
+        "input": "\"same\", \"same\", [\"same\"]",
+        "expected_output": "1",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Serialize and Deserialize Binary Tree",
+    "language": "JAVA",
+    "difficulty": "HARD",
+    "description": "Implement methods to serialize a binary tree into a string and deserialize the string back into the original tree structure using level-order or preorder traversal.",
+    "starter_code": "class TreeNode {\n    int val;\n    TreeNode left;\n    TreeNode right;\n    TreeNode(int val) {\n        this.val = val;\n    }\n}\n\npublic class Solution {\n\n    public static String solve(TreeNode root) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 15,
+    "test_cases": [
+      {
+        "input": "Tree:[1,2,3,null,null,4,5]",
+        "expected_output": "Equivalent serialized representation",
+        "is_hidden": false
+      },
+      {
+        "input": "Tree:[1]",
+        "expected_output": "Equivalent serialized representation",
+        "is_hidden": false
+      },
+      {
+        "input": "Tree:[]",
+        "expected_output": "Equivalent serialized representation",
+        "is_hidden": false
+      },
+      {
+        "input": "Tree:[5,4,null,3,null,2]",
+        "expected_output": "Equivalent serialized representation",
+        "is_hidden": true
+      },
+      {
+        "input": "Tree:[7,null,8,null,9]",
+        "expected_output": "Equivalent serialized representation",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Trapping Rain Water",
+    "language": "JAVA",
+    "difficulty": "HARD",
+    "description": "Given an elevation map represented by an integer array, compute how much rainwater can be trapped after raining.",
+    "starter_code": "public class Solution {\n\n    public static int solve(int[] height) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 15,
+    "test_cases": [
+      {
+        "input": "[0,1,0,2,1,0,1,3,2,1,2,1]",
+        "expected_output": "6",
+        "is_hidden": false
+      },
+      {
+        "input": "[4,2,0,3,2,5]",
+        "expected_output": "9",
+        "is_hidden": false
+      },
+      {
+        "input": "[2,0,2]",
+        "expected_output": "2",
+        "is_hidden": false
+      },
+      {
+        "input": "[1]",
+        "expected_output": "0",
+        "is_hidden": true
+      },
+      {
+        "input": "[5,4,3,2,1]",
+        "expected_output": "0",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "N-Queens Solver",
+    "language": "JAVA",
+    "difficulty": "HARD",
+    "description": "Given an integer n, return all distinct solutions to the n-queens puzzle. Each solution should represent the board configuration using strings.",
+    "starter_code": "import java.util.*;\n\npublic class Solution {\n\n    public static List<List<String>> solve(int n) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 15,
+    "test_cases": [
+      {
+        "input": "4",
+        "expected_output": "2",
+        "is_hidden": false
+      },
+      {
+        "input": "1",
+        "expected_output": "1",
+        "is_hidden": false
+      },
+      {
+        "input": "5",
+        "expected_output": "10",
+        "is_hidden": false
+      },
+      {
+        "input": "2",
+        "expected_output": "0",
+        "is_hidden": true
+      },
+      {
+        "input": "3",
+        "expected_output": "0",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Alien Dictionary Order",
+    "language": "JAVA",
+    "difficulty": "HARD",
+    "description": "Given a sorted dictionary of words from an alien language, determine a valid character ordering. Return an empty string if no valid ordering exists.",
+    "starter_code": "public class Solution {\n\n    public static String solve(String[] words) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 15,
+    "test_cases": [
+      {
+        "input": "[\"wrt\",\"wrf\",\"er\",\"ett\",\"rftt\"]",
+        "expected_output": "wertf",
+        "is_hidden": false
+      },
+      {
+        "input": "[\"z\",\"x\"]",
+        "expected_output": "zx",
+        "is_hidden": false
+      },
+      {
+        "input": "[\"abc\",\"abx\",\"abz\"]",
+        "expected_output": "cxz",
+        "is_hidden": false
+      },
+      {
+        "input": "[\"z\",\"x\",\"z\"]",
+        "expected_output": "",
+        "is_hidden": true
+      },
+      {
+        "input": "[\"abc\",\"ab\"]",
+        "expected_output": "",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Regular Expression Matching",
+    "language": "JAVA",
+    "difficulty": "HARD",
+    "description": "Implement regular expression matching with support for '.' and '*'. The pattern should match the entire input string.",
+    "starter_code": "public class Solution {\n\n    public static boolean solve(String s, String p) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 15,
+    "test_cases": [
+      {
+        "input": "\"aa\", \"a\"",
+        "expected_output": "false",
+        "is_hidden": false
+      },
+      {
+        "input": "\"aa\", \"a*\"",
+        "expected_output": "true",
+        "is_hidden": false
+      },
+      {
+        "input": "\"ab\", \".*\"",
+        "expected_output": "true",
+        "is_hidden": false
+      },
+      {
+        "input": "\"mississippi\", \"mis*is*p*.\"",
+        "expected_output": "false",
+        "is_hidden": true
+      },
+      {
+        "input": "\"\", \".*\"",
+        "expected_output": "true",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "LFU Cache Implementation",
+    "language": "JAVA",
+    "difficulty": "HARD",
+    "description": "Design and implement an LFU (Least Frequently Used) cache supporting get(key) and put(key, value) operations in O(1) average time. If multiple keys have the same frequency, evict the least recently used one.",
+    "starter_code": "public class Solution {\n\n    public static String[] solve(String[] operations, int[][] values) {\n\n        // Write your code here\n\n    }\n\n}",
+    "marks": 15,
+    "test_cases": [
+      {
+        "input": "Operations:[put,put,get,put,get,get], Values:[[1,1],[2,2],[1],[3,3],[2],[3]]",
+        "expected_output": "[null,null,1,null,-1,3]",
+        "is_hidden": false
+      },
+      {
+        "input": "Operations:[put,get], Values:[[1,10],[1]]",
+        "expected_output": "[null,10]",
+        "is_hidden": false
+      },
+      {
+        "input": "Operations:[put,put,get,get], Values:[[1,1],[2,2],[2],[1]]",
+        "expected_output": "[null,null,2,1]",
+        "is_hidden": false
+      },
+      {
+        "input": "Operations:[get], Values:[[5]]",
+        "expected_output": "[-1]",
+        "is_hidden": true
+      },
+      {
+        "input": "Operations:[put,put,put,get,put,get,get], Values:[[1,1],[2,2],[3,3],[1],[4,4],[2],[4]]",
+        "expected_output": "[null,null,null,1,null,-1,4]",
+        "is_hidden": true
+      }
+    ]
+  }
+]

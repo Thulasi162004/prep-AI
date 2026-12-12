@@ -1,0 +1,1052 @@
+[
+  {
+    "title": "Count Positive Numbers",
+    "language": "C",
+    "difficulty": "EASY",
+    "description": "Given an integer array and its size, return the number of positive integers present in the array.",
+    "starter_code": "#include <stdio.h>\n\nint solve(int arr[], int n)\n{\n    // Write your code here\n}",
+    "marks": 5,
+    "test_cases": [
+      {
+        "input": "5\n-1 2 0 5 -3",
+        "expected_output": "2",
+        "is_hidden": false
+      },
+      {
+        "input": "4\n1 2 3 4",
+        "expected_output": "4",
+        "is_hidden": false
+      },
+      {
+        "input": "3\n-5 -6 -7",
+        "expected_output": "0",
+        "is_hidden": false
+      },
+      {
+        "input": "1\n10",
+        "expected_output": "1",
+        "is_hidden": true
+      },
+      {
+        "input": "0",
+        "expected_output": "0",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Find First Occurrence",
+    "language": "C",
+    "difficulty": "EASY",
+    "description": "Given an integer array, its size, and a target value, return the index of the first occurrence of the target. Return -1 if the target is not found.",
+    "starter_code": "#include <stdio.h>\n\nint solve(int arr[], int n, int target)\n{\n    // Write your code here\n}",
+    "marks": 5,
+    "test_cases": [
+      {
+        "input": "5\n4 2 7 2 9\n2",
+        "expected_output": "1",
+        "is_hidden": false
+      },
+      {
+        "input": "4\n1 3 5 7\n5",
+        "expected_output": "2",
+        "is_hidden": false
+      },
+      {
+        "input": "3\n8 9 10\n6",
+        "expected_output": "-1",
+        "is_hidden": false
+      },
+      {
+        "input": "1\n100\n100",
+        "expected_output": "0",
+        "is_hidden": true
+      },
+      {
+        "input": "0\n\n5",
+        "expected_output": "-1",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Digits in Integer",
+    "language": "C",
+    "difficulty": "EASY",
+    "description": "Given an integer, return the number of digits in its decimal representation. Ignore the sign for negative numbers.",
+    "starter_code": "#include <stdio.h>\n\nint solve(int n)\n{\n    // Write your code here\n}",
+    "marks": 5,
+    "test_cases": [
+      {
+        "input": "12345",
+        "expected_output": "5",
+        "is_hidden": false
+      },
+      {
+        "input": "-789",
+        "expected_output": "3",
+        "is_hidden": false
+      },
+      {
+        "input": "8",
+        "expected_output": "1",
+        "is_hidden": false
+      },
+      {
+        "input": "0",
+        "expected_output": "1",
+        "is_hidden": true
+      },
+      {
+        "input": "-100000",
+        "expected_output": "6",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Words in a Sentence",
+    "language": "C",
+    "difficulty": "EASY",
+    "description": "Given a null-terminated string containing words separated by one or more spaces, return the total number of words.",
+    "starter_code": "#include <stdio.h>\n\nint solve(char str[])\n{\n    // Write your code here\n}",
+    "marks": 5,
+    "test_cases": [
+      {
+        "input": "Hello World",
+        "expected_output": "2",
+        "is_hidden": false
+      },
+      {
+        "input": "C programming language",
+        "expected_output": "3",
+        "is_hidden": false
+      },
+      {
+        "input": "OpenAI",
+        "expected_output": "1",
+        "is_hidden": false
+      },
+      {
+        "input": "",
+        "expected_output": "0",
+        "is_hidden": true
+      },
+      {
+        "input": "   multiple   spaces   here   ",
+        "expected_output": "3",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Reverse Character Array",
+    "language": "C",
+    "difficulty": "EASY",
+    "description": "Given a null-terminated string, reverse it in place and return the modified string.",
+    "starter_code": "#include <stdio.h>\n\nchar* solve(char str[])\n{\n    // Write your code here\n}",
+    "marks": 5,
+    "test_cases": [
+      {
+        "input": "hello",
+        "expected_output": "olleh",
+        "is_hidden": false
+      },
+      {
+        "input": "abcd",
+        "expected_output": "dcba",
+        "is_hidden": false
+      },
+      {
+        "input": "C",
+        "expected_output": "C",
+        "is_hidden": false
+      },
+      {
+        "input": "",
+        "expected_output": "",
+        "is_hidden": true
+      },
+      {
+        "input": "racecar",
+        "expected_output": "racecar",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Second Smallest Element",
+    "language": "C",
+    "difficulty": "EASY",
+    "description": "Given an integer array containing at least two distinct elements, return the second smallest distinct element.",
+    "starter_code": "#include <stdio.h>\n\nint solve(int arr[], int n)\n{\n    // Write your code here\n}",
+    "marks": 5,
+    "test_cases": [
+      {
+        "input": "4\n5 2 8 1",
+        "expected_output": "2",
+        "is_hidden": false
+      },
+      {
+        "input": "5\n10 20 30 40 50",
+        "expected_output": "20",
+        "is_hidden": false
+      },
+      {
+        "input": "2\n9 3",
+        "expected_output": "9",
+        "is_hidden": false
+      },
+      {
+        "input": "5\n1 1 2 3 4",
+        "expected_output": "2",
+        "is_hidden": true
+      },
+      {
+        "input": "4\n-5 -1 -10 -2",
+        "expected_output": "-5",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Check Sorted Array",
+    "language": "C",
+    "difficulty": "EASY",
+    "description": "Given an integer array, determine whether it is sorted in non-decreasing order. Return 1 if sorted, otherwise return 0.",
+    "starter_code": "#include <stdio.h>\n\nint solve(int arr[], int n)\n{\n    // Write your code here\n}",
+    "marks": 5,
+    "test_cases": [
+      {
+        "input": "5\n1 2 3 4 5",
+        "expected_output": "1",
+        "is_hidden": false
+      },
+      {
+        "input": "4\n1 1 2 3",
+        "expected_output": "1",
+        "is_hidden": false
+      },
+      {
+        "input": "4\n4 2 3 1",
+        "expected_output": "0",
+        "is_hidden": false
+      },
+      {
+        "input": "1\n8",
+        "expected_output": "1",
+        "is_hidden": true
+      },
+      {
+        "input": "0",
+        "expected_output": "1",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Count Character Occurrences",
+    "language": "C",
+    "difficulty": "EASY",
+    "description": "Given a null-terminated string and a character, return the number of times the character appears in the string. The comparison is case-sensitive.",
+    "starter_code": "#include <stdio.h>\n\nint solve(char str[], char ch)\n{\n    // Write your code here\n}",
+    "marks": 5,
+    "test_cases": [
+      {
+        "input": "banana\na",
+        "expected_output": "3",
+        "is_hidden": false
+      },
+      {
+        "input": "Programming\ng",
+        "expected_output": "2",
+        "is_hidden": false
+      },
+      {
+        "input": "OpenAI\nz",
+        "expected_output": "0",
+        "is_hidden": false
+      },
+      {
+        "input": "\na",
+        "expected_output": "0",
+        "is_hidden": true
+      },
+      {
+        "input": "aaaaa\na",
+        "expected_output": "5",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Recursive Sum of Array",
+    "language": "C",
+    "difficulty": "EASY",
+    "description": "Given an integer array and its size, return the sum of all elements using recursion.",
+    "starter_code": "#include <stdio.h>\n\nint solve(int arr[], int n)\n{\n    // Write your code here\n}",
+    "marks": 5,
+    "test_cases": [
+      {
+        "input": "5\n1 2 3 4 5",
+        "expected_output": "15",
+        "is_hidden": false
+      },
+      {
+        "input": "3\n10 -5 8",
+        "expected_output": "13",
+        "is_hidden": false
+      },
+      {
+        "input": "1\n9",
+        "expected_output": "9",
+        "is_hidden": false
+      },
+      {
+        "input": "0",
+        "expected_output": "0",
+        "is_hidden": true
+      },
+      {
+        "input": "4\n0 0 0 0",
+        "expected_output": "0",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Sort Array in Ascending Order",
+    "language": "C",
+    "difficulty": "EASY",
+    "description": "Given an integer array and its size, sort the array in ascending order and return the sorted array.",
+    "starter_code": "#include <stdio.h>\n\nvoid solve(int arr[], int n)\n{\n    // Write your code here\n}",
+    "marks": 5,
+    "test_cases": [
+      {
+        "input": "5\n5 3 1 4 2",
+        "expected_output": "1 2 3 4 5",
+        "is_hidden": false
+      },
+      {
+        "input": "4\n9 7 8 6",
+        "expected_output": "6 7 8 9",
+        "is_hidden": false
+      },
+      {
+        "input": "3\n2 2 1",
+        "expected_output": "1 2 2",
+        "is_hidden": false
+      },
+      {
+        "input": "1\n10",
+        "expected_output": "10",
+        "is_hidden": true
+      },
+      {
+        "input": "0",
+        "expected_output": "",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Two Sum Indices",
+    "language": "C",
+    "difficulty": "MEDIUM",
+    "description": "Given an integer array, its size, and a target value, return the indices of the two distinct elements whose sum equals the target. It is guaranteed that exactly one valid answer exists. Return the indices in ascending order.",
+    "starter_code": "#include <stdio.h>\n\nvoid solve(int arr[], int n, int target, int result[2])\n{\n    // Write your code here\n}",
+    "marks": 10,
+    "test_cases": [
+      {
+        "input": "4\n2 7 11 15\n9",
+        "expected_output": "0 1",
+        "is_hidden": false
+      },
+      {
+        "input": "3\n3 2 4\n6",
+        "expected_output": "1 2",
+        "is_hidden": false
+      },
+      {
+        "input": "2\n3 3\n6",
+        "expected_output": "0 1",
+        "is_hidden": false
+      },
+      {
+        "input": "4\n-3 4 3 90\n0",
+        "expected_output": "0 2",
+        "is_hidden": true
+      },
+      {
+        "input": "3\n1000000 -1 1\n0",
+        "expected_output": "1 2",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Maximum Subarray Sum",
+    "language": "C",
+    "difficulty": "MEDIUM",
+    "description": "Given an integer array and its size, return the maximum possible sum of any contiguous subarray.",
+    "starter_code": "#include <stdio.h>\n\nint solve(int arr[], int n)\n{\n    // Write your code here\n}",
+    "marks": 10,
+    "test_cases": [
+      {
+        "input": "9\n-2 1 -3 4 -1 2 1 -5 4",
+        "expected_output": "6",
+        "is_hidden": false
+      },
+      {
+        "input": "1\n1",
+        "expected_output": "1",
+        "is_hidden": false
+      },
+      {
+        "input": "5\n5 4 -1 7 8",
+        "expected_output": "23",
+        "is_hidden": false
+      },
+      {
+        "input": "4\n-2 -3 -1 -5",
+        "expected_output": "-1",
+        "is_hidden": true
+      },
+      {
+        "input": "1\n-10",
+        "expected_output": "-10",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Search in Rotated Sorted Array",
+    "language": "C",
+    "difficulty": "MEDIUM",
+    "description": "Given a rotated sorted array of distinct integers and a target value, return the index of the target if found. Otherwise, return -1.",
+    "starter_code": "#include <stdio.h>\n\nint solve(int arr[], int n, int target)\n{\n    // Write your code here\n}",
+    "marks": 10,
+    "test_cases": [
+      {
+        "input": "7\n4 5 6 7 0 1 2\n0",
+        "expected_output": "4",
+        "is_hidden": false
+      },
+      {
+        "input": "7\n4 5 6 7 0 1 2\n3",
+        "expected_output": "-1",
+        "is_hidden": false
+      },
+      {
+        "input": "1\n1\n0",
+        "expected_output": "-1",
+        "is_hidden": false
+      },
+      {
+        "input": "1\n1\n1",
+        "expected_output": "0",
+        "is_hidden": true
+      },
+      {
+        "input": "8\n6 7 8 1 2 3 4 5\n3",
+        "expected_output": "5",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Merge Overlapping Intervals",
+    "language": "C",
+    "difficulty": "MEDIUM",
+    "description": "Given an array of intervals sorted by their starting values, merge all overlapping intervals and return the merged intervals.",
+    "starter_code": "#include <stdio.h>\n\ntypedef struct {\n    int start;\n    int end;\n} Interval;\n\nint solve(Interval intervals[], int n, Interval result[])\n{\n    // Write your code here\n}",
+    "marks": 10,
+    "test_cases": [
+      {
+        "input": "[[1,3],[2,6],[8,10],[15,18]]",
+        "expected_output": "[[1,6],[8,10],[15,18]]",
+        "is_hidden": false
+      },
+      {
+        "input": "[[1,4],[4,5]]",
+        "expected_output": "[[1,5]]",
+        "is_hidden": false
+      },
+      {
+        "input": "[[5,7],[8,10]]",
+        "expected_output": "[[5,7],[8,10]]",
+        "is_hidden": false
+      },
+      {
+        "input": "[]",
+        "expected_output": "[]",
+        "is_hidden": true
+      },
+      {
+        "input": "[[1,10],[2,3],[4,5]]",
+        "expected_output": "[[1,10]]",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Spiral Matrix Traversal",
+    "language": "C",
+    "difficulty": "MEDIUM",
+    "description": "Given a matrix of integers, return all elements in spiral order starting from the top-left corner.",
+    "starter_code": "#include <stdio.h>\n\nvoid solve(int rows, int cols, int matrix[rows][cols], int output[])\n{\n    // Write your code here\n}",
+    "marks": 10,
+    "test_cases": [
+      {
+        "input": "[[1,2,3],[4,5,6],[7,8,9]]",
+        "expected_output": "1 2 3 6 9 8 7 4 5",
+        "is_hidden": false
+      },
+      {
+        "input": "[[1,2,3,4]]",
+        "expected_output": "1 2 3 4",
+        "is_hidden": false
+      },
+      {
+        "input": "[[1],[2],[3]]",
+        "expected_output": "1 2 3",
+        "is_hidden": false
+      },
+      {
+        "input": "[[1]]",
+        "expected_output": "1",
+        "is_hidden": true
+      },
+      {
+        "input": "[[1,2],[3,4],[5,6]]",
+        "expected_output": "1 2 4 6 5 3",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Longest Unique Substring Length",
+    "language": "C",
+    "difficulty": "MEDIUM",
+    "description": "Given a null-terminated string, return the length of the longest substring that contains no repeated characters.",
+    "starter_code": "#include <stdio.h>\n\nint solve(char str[])\n{\n    // Write your code here\n}",
+    "marks": 10,
+    "test_cases": [
+      {
+        "input": "abcabcbb",
+        "expected_output": "3",
+        "is_hidden": false
+      },
+      {
+        "input": "bbbbb",
+        "expected_output": "1",
+        "is_hidden": false
+      },
+      {
+        "input": "pwwkew",
+        "expected_output": "3",
+        "is_hidden": false
+      },
+      {
+        "input": "",
+        "expected_output": "0",
+        "is_hidden": true
+      },
+      {
+        "input": "dvdf",
+        "expected_output": "3",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Rotate Square Matrix",
+    "language": "C",
+    "difficulty": "MEDIUM",
+    "description": "Given an N x N matrix, rotate it 90 degrees clockwise in place.",
+    "starter_code": "#include <stdio.h>\n\nvoid solve(int n, int matrix[n][n])\n{\n    // Write your code here\n}",
+    "marks": 10,
+    "test_cases": [
+      {
+        "input": "[[1,2],[3,4]]",
+        "expected_output": "[[3,1],[4,2]]",
+        "is_hidden": false
+      },
+      {
+        "input": "[[1]]",
+        "expected_output": "[[1]]",
+        "is_hidden": false
+      },
+      {
+        "input": "[[1,2,3],[4,5,6],[7,8,9]]",
+        "expected_output": "[[7,4,1],[8,5,2],[9,6,3]]",
+        "is_hidden": false
+      },
+      {
+        "input": "[[5,6],[7,8]]",
+        "expected_output": "[[7,5],[8,6]]",
+        "is_hidden": true
+      },
+      {
+        "input": "[[2,4,6],[8,10,12],[14,16,18]]",
+        "expected_output": "[[14,8,2],[16,10,4],[18,12,6]]",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Product of Array Except Self",
+    "language": "C",
+    "difficulty": "MEDIUM",
+    "description": "Given an integer array, return an array where each element is the product of all other elements except itself. Do not use division.",
+    "starter_code": "#include <stdio.h>\n\nvoid solve(int arr[], int n, int output[])\n{\n    // Write your code here\n}",
+    "marks": 10,
+    "test_cases": [
+      {
+        "input": "4\n1 2 3 4",
+        "expected_output": "24 12 8 6",
+        "is_hidden": false
+      },
+      {
+        "input": "5\n-1 1 0 -3 3",
+        "expected_output": "0 0 9 0 0",
+        "is_hidden": false
+      },
+      {
+        "input": "2\n2 3",
+        "expected_output": "3 2",
+        "is_hidden": false
+      },
+      {
+        "input": "1\n5",
+        "expected_output": "1",
+        "is_hidden": true
+      },
+      {
+        "input": "2\n0 0",
+        "expected_output": "0 0",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Longest Increasing Subsequence Length",
+    "language": "C",
+    "difficulty": "MEDIUM",
+    "description": "Given an integer array, return the length of the longest strictly increasing subsequence.",
+    "starter_code": "#include <stdio.h>\n\nint solve(int arr[], int n)\n{\n    // Write your code here\n}",
+    "marks": 10,
+    "test_cases": [
+      {
+        "input": "8\n10 9 2 5 3 7 101 18",
+        "expected_output": "4",
+        "is_hidden": false
+      },
+      {
+        "input": "6\n0 1 0 3 2 3",
+        "expected_output": "4",
+        "is_hidden": false
+      },
+      {
+        "input": "7\n7 7 7 7 7 7 7",
+        "expected_output": "1",
+        "is_hidden": false
+      },
+      {
+        "input": "0",
+        "expected_output": "0",
+        "is_hidden": true
+      },
+      {
+        "input": "1\n5",
+        "expected_output": "1",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Validate Parentheses",
+    "language": "C",
+    "difficulty": "MEDIUM",
+    "description": "Given a string containing only the characters '(', ')', '{', '}', '[' and ']', determine whether the brackets are balanced and properly nested. Return 1 if valid, otherwise return 0.",
+    "starter_code": "#include <stdio.h>\n\nint solve(char str[])\n{\n    // Write your code here\n}",
+    "marks": 10,
+    "test_cases": [
+      {
+        "input": "()[]{}",
+        "expected_output": "1",
+        "is_hidden": false
+      },
+      {
+        "input": "([{}])",
+        "expected_output": "1",
+        "is_hidden": false
+      },
+      {
+        "input": "(]",
+        "expected_output": "0",
+        "is_hidden": false
+      },
+      {
+        "input": "",
+        "expected_output": "1",
+        "is_hidden": true
+      },
+      {
+        "input": "([)]",
+        "expected_output": "0",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Median of Two Sorted Arrays",
+    "language": "C",
+    "difficulty": "HARD",
+    "description": "Given two sorted integer arrays and their sizes, return the median of the combined sorted array. The expected solution should run in O(log(min(n, m))) time.",
+    "starter_code": "#include <stdio.h>\n\ndouble solve(int nums1[], int n1, int nums2[], int n2)\n{\n    // Write your code here\n}",
+    "marks": 15,
+    "test_cases": [
+      {
+        "input": "[1,3]\n2\n[2]\n1",
+        "expected_output": "2.0",
+        "is_hidden": false
+      },
+      {
+        "input": "[1,2]\n2\n[3,4]\n2",
+        "expected_output": "2.5",
+        "is_hidden": false
+      },
+      {
+        "input": "[0,0]\n2\n[0,0]\n2",
+        "expected_output": "0.0",
+        "is_hidden": false
+      },
+      {
+        "input": "[]\n0\n[1]\n1",
+        "expected_output": "1.0",
+        "is_hidden": true
+      },
+      {
+        "input": "[2]\n1\n[]\n0",
+        "expected_output": "2.0",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Trapping Rain Water",
+    "language": "C",
+    "difficulty": "HARD",
+    "description": "Given an array representing an elevation map, compute the total amount of rainwater that can be trapped after raining.",
+    "starter_code": "#include <stdio.h>\n\nint solve(int height[], int n)\n{\n    // Write your code here\n}",
+    "marks": 15,
+    "test_cases": [
+      {
+        "input": "12\n0 1 0 2 1 0 1 3 2 1 2 1",
+        "expected_output": "6",
+        "is_hidden": false
+      },
+      {
+        "input": "6\n4 2 0 3 2 5",
+        "expected_output": "9",
+        "is_hidden": false
+      },
+      {
+        "input": "3\n2 0 2",
+        "expected_output": "2",
+        "is_hidden": false
+      },
+      {
+        "input": "1\n1",
+        "expected_output": "0",
+        "is_hidden": true
+      },
+      {
+        "input": "5\n5 4 3 2 1",
+        "expected_output": "0",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Largest Rectangle in Histogram",
+    "language": "C",
+    "difficulty": "HARD",
+    "description": "Given the heights of histogram bars, return the area of the largest rectangle that can be formed.",
+    "starter_code": "#include <stdio.h>\n\nint solve(int heights[], int n)\n{\n    // Write your code here\n}",
+    "marks": 15,
+    "test_cases": [
+      {
+        "input": "6\n2 1 5 6 2 3",
+        "expected_output": "10",
+        "is_hidden": false
+      },
+      {
+        "input": "2\n2 4",
+        "expected_output": "4",
+        "is_hidden": false
+      },
+      {
+        "input": "3\n2 2 2",
+        "expected_output": "6",
+        "is_hidden": false
+      },
+      {
+        "input": "1\n1",
+        "expected_output": "1",
+        "is_hidden": true
+      },
+      {
+        "input": "6\n6 5 4 3 2 1",
+        "expected_output": "12",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Word Ladder Length",
+    "language": "C",
+    "difficulty": "HARD",
+    "description": "Given a begin word, an end word, and a dictionary of valid words, return the length of the shortest transformation sequence where only one character changes at each step and every intermediate word exists in the dictionary.",
+    "starter_code": "#include <stdio.h>\n\nint solve(char beginWord[], char endWord[], char wordList[][32], int wordCount)\n{\n    // Write your code here\n}",
+    "marks": 15,
+    "test_cases": [
+      {
+        "input": "hit cog [hot,dot,dog,lot,log,cog]",
+        "expected_output": "5",
+        "is_hidden": false
+      },
+      {
+        "input": "hit cog [hot,dot,dog,lot,log]",
+        "expected_output": "0",
+        "is_hidden": false
+      },
+      {
+        "input": "a c [a,b,c]",
+        "expected_output": "2",
+        "is_hidden": false
+      },
+      {
+        "input": "red tax [ted,tex,red,tax,tad,den,rex,pee]",
+        "expected_output": "4",
+        "is_hidden": true
+      },
+      {
+        "input": "same same [same]",
+        "expected_output": "1",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "N Queens Solution Count",
+    "language": "C",
+    "difficulty": "HARD",
+    "description": "Given an integer n, return the total number of distinct solutions to the n-queens puzzle using backtracking.",
+    "starter_code": "#include <stdio.h>\n\nint solve(int n)\n{\n    // Write your code here\n}",
+    "marks": 15,
+    "test_cases": [
+      {
+        "input": "4",
+        "expected_output": "2",
+        "is_hidden": false
+      },
+      {
+        "input": "1",
+        "expected_output": "1",
+        "is_hidden": false
+      },
+      {
+        "input": "5",
+        "expected_output": "10",
+        "is_hidden": false
+      },
+      {
+        "input": "2",
+        "expected_output": "0",
+        "is_hidden": true
+      },
+      {
+        "input": "3",
+        "expected_output": "0",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Maximum Path Sum in Binary Tree",
+    "language": "C",
+    "difficulty": "HARD",
+    "description": "Given the root of a binary tree, return the maximum path sum. A path may start and end at any nodes but every adjacent pair of nodes in the path must be connected.",
+    "starter_code": "#include <stdio.h>\n\ntypedef struct TreeNode {\n    int val;\n    struct TreeNode *left;\n    struct TreeNode *right;\n} TreeNode;\n\nint solve(TreeNode *root)\n{\n    // Write your code here\n}",
+    "marks": 15,
+    "test_cases": [
+      {
+        "input": "Tree:[1,2,3]",
+        "expected_output": "6",
+        "is_hidden": false
+      },
+      {
+        "input": "Tree:[-10,9,20,null,null,15,7]",
+        "expected_output": "42",
+        "is_hidden": false
+      },
+      {
+        "input": "Tree:[2,-1]",
+        "expected_output": "2",
+        "is_hidden": false
+      },
+      {
+        "input": "Tree:[-3]",
+        "expected_output": "-3",
+        "is_hidden": true
+      },
+      {
+        "input": "Tree:[5,4,8,11,null,13,4,7,2,null,null,null,1]",
+        "expected_output": "48",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Regular Expression Matching",
+    "language": "C",
+    "difficulty": "HARD",
+    "description": "Implement regular expression matching with support for '.' and '*'. The pattern must match the entire input string.",
+    "starter_code": "#include <stdio.h>\n\nint solve(char text[], char pattern[])\n{\n    // Write your code here\n}",
+    "marks": 15,
+    "test_cases": [
+      {
+        "input": "aa\na",
+        "expected_output": "0",
+        "is_hidden": false
+      },
+      {
+        "input": "aa\na*",
+        "expected_output": "1",
+        "is_hidden": false
+      },
+      {
+        "input": "ab\n.*",
+        "expected_output": "1",
+        "is_hidden": false
+      },
+      {
+        "input": "mississippi\nmis*is*p*.",
+        "expected_output": "0",
+        "is_hidden": true
+      },
+      {
+        "input": "\n.*",
+        "expected_output": "1",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Minimum Cost to Connect All Points",
+    "language": "C",
+    "difficulty": "HARD",
+    "description": "Given a list of 2D points, return the minimum cost required to connect all points where the cost between two points is their Manhattan distance.",
+    "starter_code": "#include <stdio.h>\n\ntypedef struct {\n    int x;\n    int y;\n} Point;\n\nint solve(Point points[], int n)\n{\n    // Write your code here\n}",
+    "marks": 15,
+    "test_cases": [
+      {
+        "input": "[[0,0],[2,2],[3,10],[5,2],[7,0]]",
+        "expected_output": "20",
+        "is_hidden": false
+      },
+      {
+        "input": "[[3,12],[-2,5],[-4,1]]",
+        "expected_output": "18",
+        "is_hidden": false
+      },
+      {
+        "input": "[[0,0]]",
+        "expected_output": "0",
+        "is_hidden": false
+      },
+      {
+        "input": "[[1,1],[1,1]]",
+        "expected_output": "0",
+        "is_hidden": true
+      },
+      {
+        "input": "[[-1,-1],[1,1],[2,3]]",
+        "expected_output": "7",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Strongly Connected Components Count",
+    "language": "C",
+    "difficulty": "HARD",
+    "description": "Given a directed graph represented by an adjacency matrix, return the number of strongly connected components in the graph.",
+    "starter_code": "#include <stdio.h>\n\nint solve(int n, int graph[n][n])\n{\n    // Write your code here\n}",
+    "marks": 15,
+    "test_cases": [
+      {
+        "input": "3\n0 1 0\n0 0 1\n1 0 0",
+        "expected_output": "1",
+        "is_hidden": false
+      },
+      {
+        "input": "4\n0 1 0 0\n0 0 1 0\n0 0 0 0\n0 0 0 0",
+        "expected_output": "4",
+        "is_hidden": false
+      },
+      {
+        "input": "2\n0 1\n1 0",
+        "expected_output": "1",
+        "is_hidden": false
+      },
+      {
+        "input": "1\n0",
+        "expected_output": "1",
+        "is_hidden": true
+      },
+      {
+        "input": "5\n0 1 0 0 0\n1 0 0 0 0\n0 0 0 1 0\n0 0 1 0 0\n0 0 0 0 0",
+        "expected_output": "3",
+        "is_hidden": true
+      }
+    ]
+  },
+  {
+    "title": "Merge K Sorted Linked Lists",
+    "language": "C",
+    "difficulty": "HARD",
+    "description": "Given k sorted singly linked lists, merge them into one sorted linked list and return the head of the merged list.",
+    "starter_code": "#include <stdio.h>\n\ntypedef struct Node {\n    int data;\n    struct Node *next;\n} Node;\n\nNode* solve(Node *lists[], int k)\n{\n    // Write your code here\n}",
+    "marks": 15,
+    "test_cases": [
+      {
+        "input": "[1->4->5],[1->3->4],[2->6]",
+        "expected_output": "1->1->2->3->4->4->5->6",
+        "is_hidden": false
+      },
+      {
+        "input": "[],[]",
+        "expected_output": "[]",
+        "is_hidden": false
+      },
+      {
+        "input": "[5],[1->2->3]",
+        "expected_output": "1->2->3->5",
+        "is_hidden": false
+      },
+      {
+        "input": "[]",
+        "expected_output": "[]",
+        "is_hidden": true
+      },
+      {
+        "input": "[-3->-1],[0],[2->2->2]",
+        "expected_output": "-3->-1->0->2->2->2",
+        "is_hidden": true
+      }
+    ]
+  }
+]
